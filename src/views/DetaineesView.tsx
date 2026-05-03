@@ -6,12 +6,12 @@ import {
   ArrowRight, FileBadge, Gavel
 } from 'lucide-react';
 import { Card, CardHeader, CardContent, CardFooter } from '../components/ui/Card';
-import Button from '../components/ui/Button';
-import Input from '../components/ui/Input';
-import Select from '../components/ui/Select';
-import Badge from '../components/ui/Badge';
-import Modal from '../components/ui/Modal';
-import CameraInput from '../components/ui/CameraInput';
+import { Button } from '../components/ui/Button';
+import { Input } from '../components/ui/Input';
+import { Select } from '../components/ui/Select';
+import { Badge } from '../components/ui/Badge';
+import { Modal } from '../components/ui/Modal';
+import { CameraInput } from '../components/ui/CameraInput';
 
 // --- Types ---
 

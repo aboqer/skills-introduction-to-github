@@ -4,7 +4,6 @@ import Layout from './components/Layout';
 import Dashboard from './components/Dashboard';
 import FormExample from './components/FormExample';
 import { 
-  DetaineesView, 
   ViolationsView, 
   PropertyView, 
   ReportsView, 
@@ -13,6 +12,7 @@ import {
   SettingsView
 } from './components/Modules';
 import CommitmentsView from './views/CommitmentsView';
+import DetaineesView from './views/DetaineesView';
 
 export default function App() {
   return (
@@ -22,7 +22,7 @@ export default function App() {
           <Layout>
             <Routes>
               <Route path="/" element={<Dashboard />} />
-              <Route path="/detainees" element={<FormExample />} />
+              <Route path="/detainees" element={<DetaineesView />} />
               <Route path="/violations" element={<ViolationsView />} />
               <Route path="/property" element={<PropertyView />} />
               <Route path="/reports" element={<ReportsView />} />
